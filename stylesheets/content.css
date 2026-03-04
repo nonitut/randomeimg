@@ -1,0 +1,47 @@
+*{ box-sizing: border-box;}
+html, body{ 
+    width: 100%;
+    overflow-x: hidden;
+    height: 100%;
+    background: bisque;
+}
+
+@font-face {
+font-family: "CarlaSansLight";
+src: url("../fonts/CarlaSansLight.ttf") format("truetype");
+font-style: Light;
+font-weight: Light;
+}
+
+p{ font-family: 'CarlaSansLight'; }
+
+#integriruemtext{
+    margin: 10% 40%;
+
+}
+
+
+
+.mydiv{
+   margin: 2% auto; 
+   width: 20vw ;
+   height: 20vw ;
+   border-radius: 1vw;
+   background: black;
+   overflow: hidden;
+
+}
+
+.image1{
+    width: 180%;
+    margin-left: -40% ;
+}
+
+.move_block{
+    width: 90vw;
+    height: 30vw;
+    overflow: hidden;
+    background-color: rgb(210, 196, 255);
+    position: relative;
+    margin-left: 5vw;
+}
